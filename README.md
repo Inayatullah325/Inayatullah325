@@ -10,11 +10,11 @@ I help startups and businesses turn app ideas into working products — from MVP
 
 ## Technical Skills
 
-**Mobile:** Flutter, Dart, Android, iOS, responsive UI, MVVM architecture
-**State management:** Riverpod, Provider
-**Backend & data:** Firebase Authentication, Cloud Firestore, push notifications, REST APIs, SQLite/Sqflite, third-party API integration
-**Integrations:** Payment gateways, Generative AI features
-**Tools:** Git, GitHub, Figma-to-Flutter implementation
+- **Mobile:** Flutter, Dart, Android, iOS, responsive UI, MVVM architecture
+- **State management:** Riverpod, Provider
+- **Backend & data:** Firebase Authentication, Cloud Firestore, push notifications, REST APIs, SQLite/Sqflite, third-party API integration
+- **Integrations:** Payment gateways, Generative AI features
+- **Tools:** Git, GitHub, Figma-to-Flutter implementation
 
 ## Featured Projects
 
